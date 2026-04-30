@@ -1,0 +1,18 @@
+[project]
+name = "md2wiki"
+version = "0.1.0"
+description = "Upload markdown documents to wiki (Confluence)"
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.31.0",
+    "markdown>=3.5",
+    "click>=8.1",
+    "pyyaml>=6.0",
+]
+
+[project.scripts]
+md2wiki = "md2wiki.cli:main"
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
