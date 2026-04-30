@@ -6,3 +6,5 @@ dist/
 build/
 .venv/
 token.txt
+.claude/
+output/
